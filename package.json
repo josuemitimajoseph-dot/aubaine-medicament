@@ -1,0 +1,14 @@
+{
+  "name": "aubaine-medicament",
+  "version": "3.3.1",
+  "private": true,
+  "description": "Aubaine du Kivu — site vitrine & boutique",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node scripts/check-site.cjs",
+    "check": "node scripts/check-site.cjs",
+    "build": "node scripts/check-site.cjs"
+  },
+  "keywords": ["aubaine", "aubaine-du-kivu", "aubaine-medicament"],
+  "license": "UNLICENSED"
+}
