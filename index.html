@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aubaine du Kivu — Pommades naturelles du Kivu</title>
+  <meta name="description" content="Pommade Aubaine du Kivu et Pommade Zira : deux soins préparés artisanalement au Kivu à base de plantes locales. Commandez à Bukavu, Goma et Kinshasa.">
+  <meta name="theme-color" content="#35492F">
+  <meta property="og:title" content="Aubaine du Kivu — Pommades naturelles du Kivu">
+  <meta property="og:description" content="Deux pommades, un savoir-faire du Kivu : Aubaine pour la peau et les douleurs, Zira pour les inconforts du quotidien.">
+  <meta property="og:image" content="assets/img/panel6.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2335492F'/%3E%3Cpath d='M16 25c0-7 3-11 8-12-1 6-4 10-8 12Zm0 0c0-5-2-8-6-9 1 5 3 8 6 9Z' fill='%23E4D3AE'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===================== BANDEAU D'ANNONCE ===================== -->
+  <div class="announce">
+    <div class="wrap announce__inner">
+      <p class="announce__text">
+        <span class="announce__dot" aria-hidden="true"></span>
+        Livraison à Bukavu sous 48 h — paiement à la livraison
+      </p>
+      <a class="announce__link" href="#boutique">Voir la boutique <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+  <!-- ===================== EN-TÊTE ===================== -->
+  <header class="site-header" id="header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#accueil" aria-label="Aubaine du Kivu, accueil">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" role="img" focusable="false">
+            <path d="M20 33c0-9 4-14 11-16-1 8-5 13-11 16Z" fill="currentColor" opacity=".9"/>
+            <path d="M20 33c0-6-3-10-8-12 1 6 4 10 8 12Z" fill="currentColor" opacity=".55"/>
+            <path d="M20 30V12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>Aubaine <em>du Kivu</em></strong>
+          <small>Pommades &amp; soins naturels</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#accueil" class="nav__link">Accueil</a>
+        <a href="#boutique" class="nav__link">Boutique</a>
+        <a href="medicament.html" class="nav__link">Médicament</a>
+        <a href="#bienfaits" class="nav__link">Bienfaits</a>
+        <a href="#rituel" class="nav__link">Le rituel</a>
+        <a href="#conseils" class="nav__link">Conseils</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <form class="search" role="search" onsubmit="return false;">
+          <label class="sr-only" for="recherche">Rechercher un produit</label>
+          <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <input id="recherche" type="search" placeholder="Rechercher…" autocomplete="off">
+        </form>
+
+        <button class="cart-btn" id="cart-open" type="button" aria-label="Ouvrir le panier">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 8h12l-1.2 11H7.2L6 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M9.5 8V6.6a2.5 2.5 0 0 1 5 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-btn__count" id="cart-count" aria-live="polite">0</span>
+        </button>
+
+        <a class="btn btn--forest btn--sm" href="#boutique">Commander</a>
+
+        <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- ===================== HÉRO ===================== -->
+    <section class="hero" id="accueil">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__veil" aria-hidden="true"></div>
+
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow eyebrow--light">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            Fabriqué au Kivu · plantes locales
+          </p>
+          <h1 class="hero__title">Le rituel naturel qui prend soin de votre peau</h1>
+          <p class="hero__lead">
+            La <strong>Pommade Aubaine du Kivu</strong> et la <strong>Pommade Zira</strong> sont
+            préparées artisanalement à partir de plantes sélectionnées au Kivu, pour apaiser,
+            nourrir et protéger la peau au quotidien.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--gold" href="#boutique">Découvrir les pommades <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost-light" href="#bienfaits">Nos bienfaits</a>
+          </div>
+
+          <ul class="hero__proof">
+            <li><strong>2</strong><span>pommades</span></li>
+            <li><strong>48 h</strong><span>livraison Bukavu</span></li>
+            <li><strong>100 %</strong><span>fait au Kivu</span></li>
+          </ul>
+        </div>
+
+        <aside class="hero__card" aria-label="Produit vedette">
+          <div class="hero__card-media">
+            <img src="assets/img/panel2.jpg" alt="Pommade Aubaine du Kivu tenue par une cliente" width="560" height="440" loading="eager">
+            <span class="badge badge--gold">Best-seller</span>
+          </div>
+          <div class="hero__card-body">
+            <p class="hero__card-kicker">Soin quotidien</p>
+            <h2 class="hero__card-title">Pommade Aubaine du Kivu</h2>
+            <p class="stars" aria-label="Note de 4,9 sur 5">
+              <span aria-hidden="true">★★★★★</span> <small>4,9 · 312 avis</small>
+            </p>
+            <div class="price">
+              <strong>15 000 FC</strong>
+              <span>≈ 5,60 $</span>
+            </div>
+            <button class="btn btn--forest btn--block" type="button"
+              data-add data-id="aubaine-75" data-name="Pommade Aubaine du Kivu 75 g" data-price="15000" data-image="assets/img/panel2.jpg">
+              Ajouter au panier
+            </button>
+            <p class="hero__card-note">Pot 75 g · fabrication artisanale</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== GARANTIES ===================== -->
+    <section class="assurance" aria-label="Nos garanties">
+      <div class="wrap assurance__grid">
+        <article class="assurance__item">
+          <span class="assurance__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </span>
+          <h3>Livraison rapide</h3>
+          <p>Bukavu en 48 h, Goma et Kinshasa par transporteur.</p>
+        </article>
+        <article class="assurance__item">
+          <span class="assurance__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 2.9 8 7 10 4.1-2 7-5.4 7-10V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Paiement sécurisé</h3>
+          <p>À la livraison, par Mobile Money ou virement.</p>
+        </article>
+        <article class="assurance__item">
+          <span class="assurance__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 8-11-1 6-4 9-8 11Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 21c0-4-2-7-6-8 1 4 3 7 6 8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 20V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Plantes locales</h3>
+          <p>Des matières premières sélectionnées au Kivu.</p>
+        </article>
+        <article class="assurance__item">
+          <span class="assurance__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Conseil personnalisé</h3>
+          <p>Une question ? Écrivez-nous sur WhatsApp.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== CATÉGORIES ===================== -->
+    <section class="section" aria-labelledby="titre-categories">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Nos soins</p>
+          <h2 id="titre-categories">Choisissez votre rituel</h2>
+          <p class="section__sub">Deux pommades, une même exigence : des plantes locales et un savoir-faire artisanal.</p>
+        </header>
+
+        <div class="categories">
+          <a class="categorie reveal" href="#boutique" data-filter="pommades">
+            <span class="categorie__circle"><img src="assets/img/panel3.jpg" alt="Texture de la pommade Aubaine" loading="lazy"></span>
+            <strong>Pommades</strong>
+            <small>Aubaine &amp; Zira</small>
+          </a>
+          <a class="categorie reveal" href="#boutique" data-filter="coffrets">
+            <span class="categorie__circle"><img src="assets/img/panel6.jpg" alt="Pots de pommade Aubaine et Zira" loading="lazy"></span>
+            <strong>Coffrets</strong>
+            <small>Le duo complet</small>
+          </a>
+          <a class="categorie reveal" href="#boutique" data-filter="soins">
+            <span class="categorie__circle"><img src="assets/img/panel4.jpg" alt="Application de la pommade sur la peau" loading="lazy"></span>
+            <strong>Soins du corps</strong>
+            <small>Peau &amp; articulations</small>
+          </a>
+          <a class="categorie reveal" href="#rituel" data-filter="rituel">
+            <span class="categorie__circle"><img src="assets/img/panel1.jpg" alt="Vue du lac Kivu depuis une fenêtre" loading="lazy"></span>
+            <strong>Le rituel</strong>
+            <small>Notre histoire</small>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BIENFAITS ===================== -->
+    <section class="section section--sage" id="bienfaits" aria-labelledby="titre-bienfaits">
+      <div class="wrap split">
+        <div class="split__media reveal">
+          <img src="assets/img/panel1.jpg" alt="Femme contemplant le lac Kivu, un rituel de douceur" loading="lazy">
+          <div class="split__tag">
+            <strong>Fait au Kivu</strong>
+            <span>Petites séries, à la main</span>
+          </div>
+        </div>
+
+        <div class="split__copy reveal">
+          <p class="eyebrow">Pourquoi Aubaine</p>
+          <h2 id="titre-bienfaits">Parce que votre peau mérite le meilleur de la nature</h2>
+          <p class="section__sub">
+            Nos pommades sont préparées à partir de plantes sélectionnées localement, selon un
+            savoir-faire transmis. Une texture fondante, un parfum végétal discret, une
+            efficacité de tous les jours.
+          </p>
+
+          <ul class="checks">
+            <li><span class="checks__mark" aria-hidden="true">✓</span> Préparée artisanalement au Kivu</li>
+            <li><span class="checks__mark" aria-hidden="true">✓</span> Plantes sélectionnées localement</li>
+            <li><span class="checks__mark" aria-hidden="true">✓</span> Application locale par massage</li>
+            <li><span class="checks__mark" aria-hidden="true">✓</span> Deux pommades complémentaires</li>
+          </ul>
+
+          <div class="split__stats">
+            <div><strong>2</strong><span>pommades</span></div>
+            <div><strong>100 %</strong><span>Kivu</span></div>
+            <div><strong>48 h</strong><span>livraison</span></div>
+          </div>
+
+          <a class="btn btn--forest" href="#boutique">Voir les produits</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BOUTIQUE ===================== -->
+    <section class="section" id="boutique" aria-labelledby="titre-boutique">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">La boutique</p>
+          <h2 id="titre-boutique">Nos produits les plus aimés</h2>
+          <p class="section__sub">Prix en francs congolais (FC), équivalence en dollars américains à titre indicatif.</p>
+        </header>
+
+        <div class="shop-bar reveal">
+          <div class="chips" role="group" aria-label="Filtrer les produits">
+            <button class="chip is-active" type="button" data-filter="tous">Tous</button>
+            <button class="chip" type="button" data-filter="pommades">Pommades</button>
+            <button class="chip" type="button" data-filter="soins">Soins</button>
+            <button class="chip" type="button" data-filter="coffrets">Coffrets</button>
+          </div>
+          <p class="shop-bar__count" id="shop-count">4 produits</p>
+        </div>
+
+        <div class="produits" id="produits">
+          <article class="produit reveal" data-cat="pommades" data-nom="Pommade Aubaine du Kivu 75 g">
+            <div class="produit__media">
+              <img src="assets/img/panel2.jpg" alt="Pommade Aubaine du Kivu, pot de 75 g" loading="lazy">
+              <span class="badge">Best-seller</span>
+            </div>
+            <div class="produit__body">
+              <p class="produit__kicker">Peau · douleurs · assainit</p>
+              <h3>Pommade Aubaine du Kivu</h3>
+              <p class="produit__desc">Pour la peau (urticaire, acné, boutons) et les douleurs (reins, rhumatismes, lumbago, entorses).</p>
+              <div class="produit__foot">
+                <div class="price">
+                  <strong>15 000 FC</strong>
+                  <span>≈ 5,60 $ · le pot</span>
+                </div>
+                <button class="cart-add" type="button" aria-label="Ajouter Pommade Aubaine du Kivu au panier"
+                  data-add data-id="aubaine-75" data-name="Pommade Aubaine du Kivu 75 g" data-price="15000" data-image="assets/img/panel2.jpg">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1.2 11H7.2L6 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 8V6.6a2.5 2.5 0 0 1 5 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 10.5v5M9.5 13h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produit reveal" data-cat="pommades" data-nom="Pommade Aubaine du Kivu format decouverte 25 g">
+            <div class="produit__media">
+              <img src="assets/img/panel3.jpg" alt="Texture onctueuse de la pommade Aubaine" loading="lazy">
+              <span class="badge badge--sage">Nouveauté</span>
+            </div>
+            <div class="produit__body">
+              <p class="produit__kicker">Format découverte</p>
+              <h3>Pommade Aubaine du Kivu — 25 g</h3>
+              <p class="produit__desc">Prendre la juste mesure avant de commencer : petit format pour tester la texture et le parfum.</p>
+              <div class="produit__foot">
+                <div class="price">
+                  <strong>7 000 FC</strong>
+                  <span>≈ 2,50 $ · le format découverte</span>
+                </div>
+                <button class="cart-add" type="button" aria-label="Ajouter Pommade Aubaine du Kivu 25 g au panier"
+                  data-add data-id="aubaine-25" data-name="Pommade Aubaine du Kivu 25 g" data-price="7000" data-image="assets/img/panel3.jpg">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1.2 11H7.2L6 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 8V6.6a2.5 2.5 0 0 1 5 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 10.5v5M9.5 13h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produit reveal" data-cat="soins" data-nom="Pommade Zira 50 g">
+            <div class="produit__media">
+              <img src="assets/img/panel5.jpg" alt="Pommade Zira, pot de 50 g" loading="lazy">
+              <span class="badge badge--sage">Nouveauté</span>
+            </div>
+            <div class="produit__body">
+              <p class="produit__kicker">Force &amp; nature</p>
+              <h3>Pommade Zira</h3>
+              <p class="produit__desc">Un soin ciblé pour les douleurs dentaires, les lèvres et gencives, et les infections cutanées.</p>
+              <div class="produit__foot">
+                <div class="price">
+                  <strong>12 000 FC</strong>
+                  <span>≈ 4,60 $ · le pot</span>
+                </div>
+                <button class="cart-add" type="button" aria-label="Ajouter Pommade Zira au panier"
+                  data-add data-id="zira-50" data-name="Pommade Zira 50 g" data-price="12000" data-image="assets/img/panel5.jpg">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1.2 11H7.2L6 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 8V6.6a2.5 2.5 0 0 1 5 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 10.5v5M9.5 13h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produit reveal" data-cat="coffrets" data-nom="Coffret duo Aubaine Zira">
+            <div class="produit__media">
+              <img src="assets/img/panel6.jpg" alt="Coffret duo des pommades Aubaine et Zira" loading="lazy">
+              <span class="badge badge--gold">−15 %</span>
+            </div>
+            <div class="produit__body">
+              <p class="produit__kicker">Le duo complet</p>
+              <h3>Coffret Aubaine + Zira</h3>
+              <p class="produit__desc">Les deux pommades réunies : l’une pour la peau, l’autre pour les inconforts.</p>
+              <div class="produit__foot">
+                <div class="price">
+                  <strong>22 000 FC</strong>
+                  <span><s>26 000 FC</s> · 2 pots</span>
+                </div>
+                <button class="cart-add" type="button" aria-label="Ajouter le coffret duo au panier"
+                  data-add data-id="duo" data-name="Coffret Aubaine + Zira" data-price="22000" data-image="assets/img/panel6.jpg">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1.2 11H7.2L6 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 8V6.6a2.5 2.5 0 0 1 5 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 10.5v5M9.5 13h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="shop-empty" id="shop-empty" hidden>Aucun produit ne correspond à cette recherche.</p>
+      </div>
+    </section>
+
+    <!-- ===================== OFFRE DUO ===================== -->
+    <section class="section" aria-labelledby="titre-offre">
+      <div class="wrap">
+        <div class="offre reveal">
+          <div class="offre__content">
+            <span class="badge badge--gold">Offre duo</span>
+            <h2 id="titre-offre">Le coffret duo à −15 %</h2>
+            <p>Deux pots pour prendre soin de la peau et soulager les inconforts. Offre valable jusqu’à la fin du mois.</p>
+            <div class="offre__actions">
+              <button class="btn btn--gold" type="button"
+                data-add data-id="duo" data-name="Coffret Aubaine + Zira" data-price="22000" data-image="assets/img/panel6.jpg">
+                Ajouter le coffret · 22 000 FC
+              </button>
+              <a class="btn btn--ghost-light" href="#boutique">Comparer les produits</a>
+            </div>
+          </div>
+          <div class="offre__media">
+            <img src="assets/img/panel6.jpg" alt="Les pots de pommade Aubaine du Kivu et Zira posés sur un plateau en bois" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALERIE / RITUEL ===================== -->
+    <section class="section section--sage" id="rituel" aria-labelledby="titre-rituel">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Le rituel en images</p>
+          <h2 id="titre-rituel">Un soin, six gestes</h2>
+          <p class="section__sub">Du lac Kivu à votre salle de bain : la récolte, la préparation, l’application.</p>
+        </header>
+
+        <div class="galerie">
+          <figure class="galerie__item galerie__item--tall reveal">
+            <img src="assets/img/panel1.jpg" alt="Vue du lac Kivu depuis une fenêtre" loading="lazy">
+            <figcaption>Le paysage du Kivu, source d’inspiration</figcaption>
+          </figure>
+          <figure class="galerie__item reveal">
+            <img src="assets/img/panel2.jpg" alt="Cliente tenant la pommade Aubaine du Kivu" loading="lazy">
+            <figcaption>La pommade Aubaine du Kivu</figcaption>
+          </figure>
+          <figure class="galerie__item reveal">
+            <img src="assets/img/panel3.jpg" alt="Texture onctueuse de la pommade" loading="lazy">
+            <figcaption>Une texture fondante</figcaption>
+          </figure>
+          <figure class="galerie__item reveal">
+            <img src="assets/img/panel4.jpg" alt="Application de la pommade sur le bras" loading="lazy">
+            <figcaption>Le geste du quotidien</figcaption>
+          </figure>
+          <figure class="galerie__item reveal">
+            <img src="assets/img/panel5.jpg" alt="Couple présentant la pommade Zira" loading="lazy">
+            <figcaption>Zira, force et nature</figcaption>
+          </figure>
+          <figure class="galerie__item galerie__item--wide reveal">
+            <img src="assets/img/panel6.jpg" alt="Pots de pommade Aubaine et Zira avec aloès" loading="lazy">
+            <figcaption>Le duo Aubaine + Zira</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VIDEO PUBLICITAIRE ===================== -->
+    <section class="section section--sage" id="pub" aria-labelledby="titre-pub">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">À regarder</p>
+          <h2 id="titre-pub">Une minute pour votre peau</h2>
+          <p class="section__sub">Le rituel, raconté en images et en gestes : récolte, préparation, application.</p>
+        </header>
+
+        <div class="video reveal">
+          <div class="video__frame">
+            <video id="pubVideo" class="video__media" controls playsinline preload="metadata"
+                   poster="assets/img/Rituel du Kivu, Aubaine et Zira.png"
+                   aria-label="Spot publicitaire Aubaine du Kivu — six séquences, 60 secondes"
+                   data-playlist='[
+                     "assets/video/aubaine-kivu-01.mp4",
+                     "assets/video/aubaine-kivu-02.mp4",
+                     "assets/video/aubaine-kivu-03.mp4",
+                     "assets/video/aubaine-kivu-04.mp4",
+                     "assets/video/aubaine-kivu-05.mp4",
+                     "assets/video/aubaine-kivu-06.mp4"
+                   ]'>
+              <source src="assets/video/aubaine-kivu-01.mp4" type="video/mp4">
+              <!-- Solution de secours si le spot unique est servi ailleurs -->
+              <a href="assets/video/aubaine-kivu-pub-audiovizuel.mp4">Télécharger le spot publicitaire (MP4)</a>.
+            </video>
+          </div>
+
+          <div class="video__bar">
+            <span class="video__counter" id="pubCounter" aria-live="polite">Séquence 1 / 6</span>
+            <div class="video__chapters" id="pubChapters" role="group" aria-label="Choisir une séquence du spot">
+              <button type="button" class="video__chip" data-index="0" aria-label="Séquence 1">01</button>
+              <button type="button" class="video__chip" data-index="1" aria-label="Séquence 2">02</button>
+              <button type="button" class="video__chip" data-index="2" aria-label="Séquence 3">03</button>
+              <button type="button" class="video__chip" data-index="3" aria-label="Séquence 4">04</button>
+              <button type="button" class="video__chip" data-index="4" aria-label="Séquence 5">05</button>
+              <button type="button" class="video__chip" data-index="5" aria-label="Séquence 6">06</button>
+            </div>
+          </div>
+
+          <div class="video__cap">
+            <span class="badge badge--gold">Spot · 60 s · 6 séquences</span>
+            <p>« Fabriqué au Kivu, pour votre peau. »</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TÉMOIGNAGES ===================== -->
+    <section class="section" aria-labelledby="titre-avis">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Elles et ils en parlent</p>
+          <h2 id="titre-avis">La confiance de nos clients</h2>
+        </header>
+
+        <div class="avis">
+          <figure class="avis__card reveal">
+            <p class="stars" aria-label="5 sur 5"><span aria-hidden="true">★★★★★</span></p>
+            <blockquote>« Ma peau ne tire plus après la douche. La texture est douce et l’odeur reste discrète. »</blockquote>
+            <figcaption>
+              <span class="avis__avatar" aria-hidden="true">NK</span>
+              <span><strong>Nadine K.</strong><small>Bukavu</small></span>
+            </figcaption>
+          </figure>
+          <figure class="avis__card reveal">
+            <p class="stars" aria-label="5 sur 5"><span aria-hidden="true">★★★★★</span></p>
+            <blockquote>« J’utilise Zira le soir sur les zones sensibles. En deux semaines, les démangeaisons ont diminué. »</blockquote>
+            <figcaption>
+              <span class="avis__avatar" aria-hidden="true">JM</span>
+              <span><strong>Jean-Marie B.</strong><small>Goma</small></span>
+            </figcaption>
+          </figure>
+          <figure class="avis__card reveal">
+            <p class="stars" aria-label="5 sur 5"><span aria-hidden="true">★★★★★</span></p>
+            <blockquote>« Le coffret est arrivé en 48 h à Bukavu, bien emballé. Les deux pots sentent bon les plantes. »</blockquote>
+            <figcaption>
+              <span class="avis__avatar" aria-hidden="true">AS</span>
+              <span><strong>Aminata S.</strong><small>Kinshasa</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONSEILS ===================== -->
+    <section class="section section--sage" id="conseils" aria-labelledby="titre-conseils">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Le journal</p>
+          <h2 id="titre-conseils">Rituels &amp; conseils de soin</h2>
+          <p class="section__sub">Trois gestes simples pour tirer le meilleur de votre pommade.</p>
+        </header>
+
+        <div class="journal">
+          <article class="journal__card reveal">
+            <img src="assets/img/panel3.jpg" alt="Prélever une petite quantité de pommade" loading="lazy">
+            <div class="journal__body">
+              <span class="journal__tag">Application</span>
+              <h3>La bonne dose, le bon geste</h3>
+              <p>Une petite quantité suffit pour une zone du corps. Chauffez la pommade entre les paumes avant de masser en cercles.</p>
+              <a href="#boutique">Découvrir la pommade <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="journal__card reveal">
+            <img src="assets/img/panel4.jpg" alt="Masser la pommade sur la peau" loading="lazy">
+            <div class="journal__body">
+              <span class="journal__tag">Rituel</span>
+              <h3>Le soir, sur peau propre</h3>
+              <p>Après la douche, la peau est plus réceptive. Massez doucement jusqu’à absorption complète.</p>
+              <a href="#bienfaits">Voir les bienfaits <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="journal__card reveal">
+            <img src="assets/img/panel6.jpg" alt="Les pots de pommade avec des feuilles d’aloès" loading="lazy">
+            <div class="journal__body">
+              <span class="journal__tag">Conservation</span>
+              <h3>Garder le pot à l’abri</h3>
+              <p>Conservez la pommade au frais et au sec, à l’abri de la lumière, et refermez bien le couvercle.</p>
+              <a href="#contact">Poser une question <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER ===================== -->
+    <section class="section" aria-labelledby="titre-newsletter">
+      <div class="wrap">
+        <div class="newsletter reveal">
+          <div class="newsletter__copy">
+            <p class="eyebrow eyebrow--light">Restons en contact</p>
+            <h2 id="titre-newsletter">Conseils de soin et nouveautés</h2>
+            <p>Une lettre par mois : rituels, récoltes et offres réservées à nos clients.</p>
+          </div>
+          <form class="newsletter__form" id="newsletter-form" novalidate>
+            <label class="sr-only" for="email">Votre adresse e-mail</label>
+            <input id="email" type="email" name="email" placeholder="Votre adresse e-mail" autocomplete="email" required>
+            <button class="btn btn--gold" type="submit">Je m’inscris</button>
+            <p class="newsletter__note">Pas de spam. Désinscription en un clic.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="footer" id="contact">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#accueil" aria-label="Aubaine du Kivu, accueil">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><path d="M20 33c0-9 4-14 11-16-1 8-5 13-11 16Z" fill="currentColor" opacity=".9"/><path d="M20 33c0-6-3-10-8-12 1 6 4 10 8 12Z" fill="currentColor" opacity=".55"/><path d="M20 30V12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand__text"><strong>Aubaine <em>du Kivu</em></strong><small>Pommades &amp; soins naturels</small></span>
+        </a>
+        <p class="footer__about">Des pommades préparées au Kivu à partir de plantes locales, pour le soin quotidien de la peau.</p>
+        <ul class="footer__contact">
+          <li>
+            <svg class="footer__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h2.2l1.6 3.7-2 1.4a12 12 0 0 0 5.1 5.1l1.4-2 3.7 1.6v2.2a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <a href="tel:+243851306600">0851306600</a>
+          </li>
+          <li>
+            <svg class="footer__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h2.2l1.6 3.7-2 1.4a12 12 0 0 0 5.1 5.1l1.4-2 3.7 1.6v2.2a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <a href="tel:+243899858093">0899858093</a>
+          </li>
+          <li>
+            <svg class="footer__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h2.2l1.6 3.7-2 1.4a12 12 0 0 0 5.1 5.1l1.4-2 3.7 1.6v2.2a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <a href="https://wa.me/243851306600" target="_blank" rel="noopener">WhatsApp 0851306600</a>
+          </li>
+          <li>
+            <svg class="footer__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h2.2l1.6 3.7-2 1.4a12 12 0 0 0 5.1 5.1l1.4-2 3.7 1.6v2.2a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <a href="https://wa.me/243899858093" target="_blank" rel="noopener">WhatsApp 0899858093</a>
+          </li>
+          <li>
+            <svg class="footer__ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3.8 6.8 8.2 6 8.2-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <a href="mailto:josuemitimajoseph@gmail.com">josuemitimajoseph@gmail.com</a>
+          </li>
+          <li>
+            <svg class="footer__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.5-5.6 6.5-10.2A6.5 6.5 0 0 0 5.5 10.8C5.5 15.4 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span>Bukavu, Sud-Kivu, RDC</span>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="footer__col" aria-label="Boutique">
+        <h3>Boutique</h3>
+        <a href="#boutique">Pommade Aubaine</a>
+        <a href="#boutique">Pommade Zira</a>
+        <a href="#boutique">Coffret duo</a>
+        <a href="#boutique">Tous les produits</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Informations">
+        <h3>Informations</h3>
+        <a href="medicament.html">Médicament</a>
+        <a href="#bienfaits">Les bienfaits</a>
+        <a href="#rituel">Le rituel</a>
+        <a href="#conseils">Conseils</a>
+        <a href="#contact">Livraison &amp; paiement</a>
+      </nav>
+
+      <div class="footer__col">
+        <h3>Commandes</h3>
+        <p class="footer__small">Du lundi au samedi, 8 h – 18 h.</p>
+        <button class="btn btn--gold btn--sm" type="button" data-open-cart>Voir mon panier</button>
+        <p class="footer__small footer__small--muted">Paiement à la livraison, Mobile Money ou virement.</p>
+      </div>
+    </div>
+
+    <div class="wrap footer__bottom">
+      <p>© <span id="year">2026</span> Aubaine du Kivu. Tous droits réservés.</p>
+      <p class="footer__legal">
+        Produits cosmétiques à base de plantes. Ne remplacent pas un avis médical.
+        <a href="#contact">Mentions légales</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===================== PANIER ===================== -->
+  <div class="drawer-overlay" id="drawer-overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-labelledby="drawer-titre" aria-hidden="true">
+    <header class="drawer__head">
+      <h2 id="drawer-titre">Votre panier</h2>
+      <button class="drawer__close" id="cart-close" type="button" aria-label="Fermer le panier">✕</button>
+    </header>
+
+    <div class="drawer__body" id="cart-items"></div>
+
+    <footer class="drawer__foot">
+      <div class="drawer__total">
+        <span>Total</span>
+        <strong id="cart-total">0 FC</strong>
+      </div>
+      <p class="drawer__note">Livraison offerte à Bukavu dès 50 000 FC.</p>
+      <button class="btn btn--forest btn--block" id="checkout" type="button">Commander</button>
+      <p class="drawer__hint" id="checkout-hint">Vous allez être redirigé directement sur WhatsApp pour finaliser votre commande.</p>
+    </footer>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
