@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Médicament — Aubaine du Kivu</title>
+  <meta name="description" content="Spot publicitaire 60 secondes et présentation des pommades Aubaine et Zira, fabriquées au Kivu.">
+  <meta name="theme-color" content="#35492F">
+  <meta property="og:title" content="Médicament — Aubaine du Kivu">
+  <meta property="og:description" content="Spot publicitaire 60 s : récolte, préparation, application, Aubaine et Zira.">
+  <meta property="og:image" content="assets/img/Rituel du Kivu, Aubaine et Zira.png">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2335492F'/%3E%3Cpath d='M16 25c0-7 3-11 8-12-1 6-4 10-8 12Zm0 0c0-5-2-8-6-9 1 5 3 8 6 9Z' fill='%23E4D3AE'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===================== EN-TÊTE ===================== -->
+  <header class="site-header" id="header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html#accueil" aria-label="Aubaine du Kivu, accueil">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" role="img" focusable="false">
+            <path d="M20 33c0-9 4-14 11-16-1 8-5 13-11 16Z" fill="currentColor" opacity=".9"/>
+            <path d="M20 33c0-6-3-10-8-12 1 6 4 10 8 12Z" fill="currentColor" opacity=".55"/>
+            <path d="M20 30V12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>Aubaine <em>du Kivu</em></strong>
+          <small>Pommades &amp; soins naturels</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="index.html#accueil" class="nav__link">Accueil</a>
+        <a href="index.html#boutique" class="nav__link">Boutique</a>
+        <a href="medicament.html" class="nav__link is-active" aria-current="page">Médicament</a>
+        <a href="index.html#bienfaits" class="nav__link">Bienfaits</a>
+        <a href="index.html#rituel" class="nav__link">Le rituel</a>
+        <a href="index.html#conseils" class="nav__link">Conseils</a>
+        <a href="index.html#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--forest btn--sm" href="index.html#boutique">Commander</a>
+        <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- ===================== SOUS-PAGE MÉDICAMENT ===================== -->
+    <section class="section section--sage" id="medicament" aria-labelledby="titre-medicament">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Sous-page médicament</p>
+          <h1 id="titre-medicament">Médicament</h1>
+          <p class="section__sub">Présentation des pommades, racontée en images et en gestes.</p>
+        </header>
+
+        <div class="reveal" style="background:var(--cream);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:clamp(18px,4vw,28px);margin-bottom:28px">
+          <h2>Aubaine du Kivu &amp; Zira</h2>
+          <p>
+            <strong>Pommade Aubaine du Kivu</strong> (pot 75 g ou 25 g) et <strong>Pommade Zira</strong>
+            (pot 50 g) sont préparées artisanalement au Kivu à partir de plantes locales.
+            Les montants sont en francs congolais (FC). Commandez sur la page principale.
+          </p>
+          <p class="section__sub">
+            Produits cosmétiques à base de plantes ; ils ne remplacent pas un avis médical.
+          </p>
+          <p>
+            <a class="btn btn--forest btn--sm" href="index.html#boutique">Voir la boutique</a>
+          </p>
+        </div>
+
+        <!-- ===================== VIDÉO PUBLICITAIRE ===================== -->
+        <section id="pub" aria-labelledby="titre-pub">
+          <header class="section__head reveal">
+            <p class="eyebrow">À regarder</p>
+            <h2 id="titre-pub">Une minute pour votre peau</h2>
+            <p class="section__sub">Le rituel, raconté en images et en gestes : récolte, préparation, application.</p>
+          </header>
+
+          <div class="video reveal">
+            <div class="video__frame">
+              <video id="pubVideo" class="video__media" controls playsinline preload="metadata"
+                     poster="assets/img/Rituel du Kivu, Aubaine et Zira.png"
+                     aria-label="Spot publicitaire Aubaine du Kivu — six séquences, 60 secondes"
+                     data-playlist='[
+                       "assets/video/aubaine-kivu-01.mp4",
+                       "assets/video/aubaine-kivu-02.mp4",
+                       "assets/video/aubaine-kivu-03.mp4",
+                       "assets/video/aubaine-kivu-04.mp4",
+                       "assets/video/aubaine-kivu-05.mp4",
+                       "assets/video/aubaine-kivu-06.mp4"
+                     ]'>
+                <source src="assets/video/aubaine-kivu-01.mp4" type="video/mp4">
+                <a href="assets/video/aubaine-kivu-pub-audiovizuel.mp4">Télécharger le spot publicitaire (MP4)</a>.
+              </video>
+            </div>
+
+            <div class="video__bar">
+              <span class="video__counter" id="pubCounter" aria-live="polite">Séquence 1 / 6</span>
+              <div class="video__chapters" id="pubChapters" role="group" aria-label="Choisir une séquence du spot">
+                <button type="button" class="video__chip" data-index="0" aria-label="Séquence 1">01</button>
+                <button type="button" class="video__chip" data-index="1" aria-label="Séquence 2">02</button>
+                <button type="button" class="video__chip" data-index="2" aria-label="Séquence 3">03</button>
+                <button type="button" class="video__chip" data-index="3" aria-label="Séquence 4">04</button>
+                <button type="button" class="video__chip" data-index="4" aria-label="Séquence 5">05</button>
+                <button type="button" class="video__chip" data-index="5" aria-label="Séquence 6">06</button>
+              </div>
+            </div>
+
+            <div class="video__cap">
+              <span class="badge badge--gold">Spot · 60 s · 6 séquences</span>
+              <p>« Fabriqué au Kivu, pour votre peau. »</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer class="footer" id="contact">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <p class="footer__about">Des pommades préparées au Kivu à partir de plantes locales, pour le soin quotidien de la peau.</p>
+        <ul class="footer__contact">
+          <li><a href="tel:+243851306600">0851306600</a></li>
+          <li><a href="tel:+243899858093">0899858093</a></li>
+          <li><a href="mailto:josuemitimajoseph@gmail.com">josuemitimajoseph@gmail.com</a></li>
+          <li><a href="https://wa.me/243851306600" target="_blank" rel="noopener">WhatsApp 0851306600</a></li>
+          <li><a href="https://wa.me/243899858093" target="_blank" rel="noopener">WhatsApp 0899858093</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>© <span id="year">2026</span> Aubaine du Kivu. Tous droits réservés.</p>
+      <p class="footer__legal">
+        Produits cosmétiques à base de plantes. Ne remplacent pas un avis médical.
+        <a href="index.html#contact">Mentions légales</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===================== PANIER (masqué, requis par app.js) ===================== -->
+  <div class="drawer-overlay" id="drawer-overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-labelledby="drawer-titre" aria-hidden="true" hidden>
+    <header class="drawer__head">
+      <h2 id="drawer-titre">Votre panier</h2>
+      <button class="drawer__close" id="cart-close" type="button" aria-label="Fermer le panier">✕</button>
+    </header>
+    <div class="drawer__body" id="cart-items"></div>
+    <footer class="drawer__foot">
+      <p><strong>Total</strong> <span id="cart-total">0 FC</span></p>
+      <button class="btn btn--gold" id="checkout" type="button">Commander sur WhatsApp</button>
+    </footer>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
